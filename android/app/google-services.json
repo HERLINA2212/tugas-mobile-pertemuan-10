@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12441406930",
+    "project_id": "aplikasi-katalog-flutter-5d32c",
+    "storage_bucket": "aplikasi-katalog-flutter-5d32c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12441406930:android:3dde38882f9a48ba250c0b",
+        "android_client_info": {
+          "package_name": "com.example.herlina_pertemuan10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApY9aIrfh223J3ooeKZrmihmo9Ot-hbWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
